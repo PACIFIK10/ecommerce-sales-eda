@@ -1,0 +1,55 @@
+{
+  "raw_rows": 541909,
+  "raw_columns": [
+    "InvoiceNo",
+    "StockCode",
+    "Description",
+    "Quantity",
+    "InvoiceDate",
+    "UnitPrice",
+    "CustomerID",
+    "Country"
+  ],
+  "steps": [
+    {
+      "step": "Drop rows missing invoice / stock code / date",
+      "rows_before": 541909,
+      "rows_removed": 0,
+      "rows_after": 541909
+    },
+    {
+      "step": "Drop blank invoice numbers",
+      "rows_before": 541909,
+      "rows_removed": 0,
+      "rows_after": 541909
+    },
+    {
+      "step": "Remove cancelled invoices (C-prefixed)",
+      "rows_before": 541909,
+      "rows_removed": 9288,
+      "rows_after": 532621
+    },
+    {
+      "step": "Keep positive quantity and unit price",
+      "rows_before": 532621,
+      "rows_removed": 2517,
+      "rows_after": 530104
+    },
+    {
+      "step": "Drop duplicate line items",
+      "rows_before": 530104,
+      "rows_removed": 5226,
+      "rows_after": 524878
+    }
+  ],
+  "clean_rows": 524878,
+  "rows_removed_total": 17031,
+  "rows_removed_pct": 3.14,
+  "date_min": "2010-12-01 08:26:00",
+  "date_max": "2011-12-09 12:50:00",
+  "missing_customer_id_pct": 25.18,
+  "total_revenue": 10642110.8,
+  "unique_invoices": 19960,
+  "unique_customers": 4338,
+  "unique_products": 4015
+}

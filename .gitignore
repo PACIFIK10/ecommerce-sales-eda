@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw and intermediate data (download with scripts/download_data.py)
+data/raw/
+data/processed/
+
+# OS
+.DS_Store

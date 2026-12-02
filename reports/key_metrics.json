@@ -1,0 +1,111 @@
+{
+  "date_min": "2010-12-01 08:26:00",
+  "date_max": "2011-12-09 12:50:00",
+  "revenue_total": 10642110.8,
+  "orders_total": 19960,
+  "customers_identified": 4338,
+  "products_total": 4015,
+  "countries_total": 38,
+  "avg_order_value": 533.17,
+  "avg_units_per_order": 279.18,
+  "median_units_per_order": 150.0,
+  "guest_revenue_share_pct": 16.49,
+  "repeat_customer_share_pct": 65.58,
+  "top20_customer_revenue_share_pct": 74.68,
+  "best_month": {
+    "month": "2011-11",
+    "revenue": 1503866.78
+  },
+  "best_country": {
+    "country": "United Kingdom",
+    "revenue": 9001744.09,
+    "share_pct": 84.59
+  },
+  "best_product": {
+    "description": "REGENCY CAKESTAND 3 TIER",
+    "revenue": 174156.54,
+    "units": 13851
+  },
+  "largest_segment_by_revenue": {
+    "segment": "Champions",
+    "revenue_share_pct": 64.47,
+    "customer_share_pct": 21.72
+  },
+  "basket_size": {
+    "mean_units": 279.18,
+    "median_units": 150.0,
+    "p90_units": 528.1000000000022
+  },
+  "segment_table": [
+    {
+      "Segment": "Champions",
+      "Customers": 942,
+      "Revenue": 5729483.37,
+      "AvgMonetary": 6082.25,
+      "AvgFrequency": 11.2,
+      "AvgRecency": 12.0,
+      "CustomerSharePct": 21.72,
+      "RevenueSharePct": 64.47
+    },
+    {
+      "Segment": "Loyal Customers",
+      "Customers": 770,
+      "Revenue": 1439911.78,
+      "AvgMonetary": 1870.02,
+      "AvgFrequency": 4.16,
+      "AvgRecency": 34.71,
+      "CustomerSharePct": 17.75,
+      "RevenueSharePct": 16.2
+    },
+    {
+      "Segment": "New / Promising",
+      "Customers": 308,
+      "Revenue": 136193.4,
+      "AvgMonetary": 442.19,
+      "AvgFrequency": 1.24,
+      "AvgRecency": 17.57,
+      "CustomerSharePct": 7.1,
+      "RevenueSharePct": 1.53
+    },
+    {
+      "Segment": "Big Spenders - Cooling",
+      "Customers": 382,
+      "Revenue": 907444.99,
+      "AvgMonetary": 2375.51,
+      "AvgFrequency": 3.53,
+      "AvgRecency": 133.25,
+      "CustomerSharePct": 8.81,
+      "RevenueSharePct": 10.21
+    },
+    {
+      "Segment": "Needs Attention",
+      "Customers": 715,
+      "Revenue": 289359.96,
+      "AvgMonetary": 404.7,
+      "AvgFrequency": 1.58,
+      "AvgRecency": 74.19,
+      "CustomerSharePct": 16.48,
+      "RevenueSharePct": 3.26
+    },
+    {
+      "Segment": "At Risk",
+      "Customers": 393,
+      "Revenue": 195526.5,
+      "AvgMonetary": 497.52,
+      "AvgFrequency": 2.69,
+      "AvgRecency": 164.26,
+      "CustomerSharePct": 9.06,
+      "RevenueSharePct": 2.2
+    },
+    {
+      "Segment": "Lost / Hibernating",
+      "Customers": 828,
+      "Revenue": 189288.89,
+      "AvgMonetary": 228.61,
+      "AvgFrequency": 1.04,
+      "AvgRecency": 226.33,
+      "CustomerSharePct": 19.09,
+      "RevenueSharePct": 2.13
+    }
+  ]
+}
