@@ -1,4 +1,4 @@
-# E-commerce Sales — Exploratory Data Analysis
+# E-commerce Sales - Exploratory Data Analysis
 
 End-to-end EDA of **541,909 real transactions** from a UK-based online gift retailer (Dec 2010 – Dec 2011), built with **Python, Pandas, NumPy, Matplotlib and Seaborn**.
 
